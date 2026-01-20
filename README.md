@@ -13,8 +13,8 @@ thousands of parcels in real-time.
 3. Run the program
 
 ## Team Members
-Leeza Qayyum
-Iman Fatima
-Wasama Adal
+Leeza Qayyum,
+Iman Fatima,
+Wasama Adal,
 Kisfa Javed
 
